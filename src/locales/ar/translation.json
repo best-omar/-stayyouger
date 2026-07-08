@@ -1,0 +1,157 @@
+{
+  "brand": {
+    "name": "MyWorld Products",
+    "by": "بواسطة OmarSoft · Jlidi Network Solutions",
+    "tagline": "Best Future With BestOmar"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "categories": "الفئات",
+    "about": "من نحن",
+    "contact": "اتصل بنا",
+    "wellnessStore": "متجر الصحة والجمال",
+    "training": "الدورات التدريبية"
+  },
+  "hero": {
+    "eyebrow": "OmarSoft · Jlidi Network Solutions · تونس",
+    "title": "عالم من الرفاهية الفاخرة، مصمم من أجلك",
+    "subtitle": "اكتشف كتالوج MyWorld Products بالكامل — عناية بالبشرة والشعر ومكملات صحية وعطور، بعناية بيت أزياء راقٍ.",
+    "cta_primary": "استكشف الكتالوج",
+    "cta_secondary": "قصتنا",
+    "scroll": "مرّر للأسفل للاكتشاف"
+  },
+  "intro": {
+    "eyebrow": "المؤسسة",
+    "title": "OmarSoft، أُسست على الثقة والخبرة",
+    "body": "أسسها عمر جليدي (BestOmar)، تجمع OmarSoft · Jlidi Network Solutions بين الخبرة التقنية والتسويق الرقمي ومجموعة مختارة من منتجات العناية الفاخرة، انطلاقاً من جربة، تونس، إلى العالم.",
+    "stat_products": "منتج",
+    "stat_categories": "فئة",
+    "stat_languages": "لغة"
+  },
+  "categories": {
+    "title": "تسوّق حسب الفئة",
+    "subtitle": "أربعة عوالم، معيار واحد من التميز",
+    "skincare": "العناية بالبشرة",
+    "skincare_desc": "سيرومات وعلاجات مغذاة بالذهب لبشرة مشرقة",
+    "haircare": "العناية بالشعر",
+    "haircare_desc": "طقوس لفروة رأس وشعر أقوى وألمع",
+    "wellness": "التغذية والعافية",
+    "wellness_desc": "كولاجين ومناعة وتركيبات للأداء",
+    "fragrance": "العطور",
+    "fragrance_desc": "عطور جسم مميزة لكل مزاج",
+    "viewAll": "عرض الكل",
+    "count_one": "{{count}} منتج",
+    "count_other": "{{count}} منتجات"
+  },
+  "popular": {
+    "title": "المفضلة لدينا",
+    "subtitle": "المنتجات التي يعود إليها مجتمعنا دائماً"
+  },
+  "cta": {
+    "title": "هل أنت مستعد لبناء روتين MyWorld الخاص بك؟",
+    "body": "تصفح الكتالوج الكامل، أو تواصل مباشرة عبر واتساب للحصول على استشارة شخصية من BestOmar.",
+    "browse": "تصفح المنتجات",
+    "whatsapp": "تحدث عبر واتساب"
+  },
+  "products": {
+    "title": "كل المنتجات",
+    "subtitle": "39 تركيبة موزعة على 4 فئات — تصفية سريعة في ثوانٍ",
+    "search_placeholder": "ابحث عن منتج أو مكوّن أو سلسلة…",
+    "all_categories": "كل الفئات",
+    "no_results_title": "لا توجد منتجات مطابقة لبحثك",
+    "no_results_body": "جرّب كلمة أخرى أو أعد ضبط عوامل التصفية.",
+    "clear_filters": "إعادة ضبط عوامل التصفية",
+    "results_one": "{{count}} نتيجة",
+    "results_other": "{{count}} نتائج",
+    "kit_badge": "عينة تجريبية",
+    "popular_badge": "الأكثر مبيعاً",
+    "view_details": "عرض التفاصيل",
+    "order_now": "اطلب الآن",
+    "prev": "السابق",
+    "next": "التالي",
+    "page": "صفحة {{current}} من {{total}}"
+  },
+  "product_detail": {
+    "back": "العودة إلى المنتجات",
+    "sku": "المرجع",
+    "line": "السلسلة",
+    "category": "الفئة",
+    "availability": "متوفر في",
+    "description_title": "عن هذا المنتج",
+    "whatsapp_button": "تواصل عبر واتساب",
+    "gallery_hint": "اضغط على الصورة للتكبير",
+    "form_title": "مهتم بهذا المنتج؟",
+    "form_subtitle": "أرسل لنا بياناتك وسنتواصل معك قريباً.",
+    "related_title": "قد يعجبك أيضاً",
+    "regions": {
+      "international": "دولي",
+      "iraq": "العراق",
+      "egypt": "مصر"
+    }
+  },
+  "categories_page": {
+    "title": "الفئات",
+    "subtitle": "استكشف MyWorld Products، منظمة حسب الطقوس"
+  },
+  "about": {
+    "eyebrow": "من نحن",
+    "title": "خبرة تقنية تلتقي بالرفاهية الفاخرة",
+    "p1": "تأسست OmarSoft · Jlidi Network Solutions على يد عمر جليدي، المعروف في تونس وخارجها باسم BestOmar، لتجمع بين ثلاثة مجالات: خدمات الشبكات والمعلوماتية، التسويق الرقمي، والتوزيع المختار لمنتجات العناية والجمال الفاخرة.",
+    "p2": "MyWorld Products هو قسم العافية التابع لـ OmarSoft — كتالوج مختار بعناية من منتجات العناية بالبشرة والشعر والتغذية والعطور، يُوزَّع عبر شبكة MyLifestyle، ويُعرض هنا بنفس الحرفية الرقمية التي تطبقها OmarSoft على كل مشاريعها.",
+    "mission_title": "المهمة",
+    "mission_body": "جعل الرفاهية الفاخرة والتكنولوجيا في متناول الجميع، بنصح صادق وخدمة ما بعد بيع حقيقية.",
+    "vision_title": "الرؤية",
+    "vision_body": "أن نصبح الاسم الأكثر ثقة في تونس — وشمال أفريقيا — في الخدمات الرقمية ومنتجات نمط الحياة المختارة.",
+    "values_title": "القيم",
+    "values_body": "الشفافية والحرفية وبناء علاقات طويلة الأمد بدلاً من البيع لمرة واحدة.",
+    "cta": "تواصل معنا"
+  },
+  "contact": {
+    "eyebrow": "اتصل بنا",
+    "title": "لنتحدث",
+    "subtitle": "لديك سؤال حول منتج، أو طلبية بالجملة، أو شراكة؟ يسعدنا التواصل معك.",
+    "form": {
+      "name": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "phone": "رقم الهاتف",
+      "message": "الرسالة",
+      "message_placeholder": "أخبرنا عمّا تبحث عنه…",
+      "submit": "إرسال الرسالة",
+      "sending": "جارٍ الإرسال…",
+      "success": "شكراً — تم تجهيز رسالتك. يرجى تأكيد الإرسال من تطبيق البريد الإلكتروني الخاص بك.",
+      "required": "هذا الحقل مطلوب"
+    },
+    "info_title": "معلومات التواصل",
+    "address": "جربة ميدون، تونس",
+    "hours": "الإثنين–السبت · 9:00–18:00",
+    "social_title": "تابعنا"
+  },
+  "footer": {
+    "tagline": "Best Future With BestOmar",
+    "quick_links": "روابط سريعة",
+    "our_network": "شبكتنا",
+    "legal": "قانوني",
+    "privacy": "سياسة الخصوصية",
+    "terms": "شروط الاستخدام",
+    "rights": "جميع الحقوق محفوظة.",
+    "wellness_store": "متجر الصحة والجمال",
+    "training_courses": "التدريب والدورات",
+    "made_with": "تجربة رقمية من OmarSoft"
+  },
+  "common": {
+    "darkMode": "تبديل الوضع الداكن",
+    "language": "اللغة",
+    "backToTop": "العودة للأعلى",
+    "whatsapp": "تحدث معنا عبر واتساب",
+    "loading": "جارٍ التحميل…"
+  },
+  "seo": {
+    "home_title": "MyWorld Products | OmarSoft · Jlidi Network Solutions",
+    "home_desc": "اكتشف MyWorld Products — كتالوج فاخر للعناية بالبشرة والشعر والعافية والعطور، من اختيار OmarSoft · Jlidi Network Solutions.",
+    "products_title": "كل المنتجات | MyWorld Products",
+    "about_title": "من نحن | MyWorld Products",
+    "contact_title": "اتصل بنا | MyWorld Products",
+    "categories_title": "الفئات | MyWorld Products"
+  }
+}

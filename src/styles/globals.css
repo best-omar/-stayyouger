@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: theme('fontFamily.body');
+}
+
+html[dir='rtl'] body {
+  font-family: theme('fontFamily.arBody');
+}
+
+::selection {
+  background-color: theme('colors.gold.500');
+  color: theme('colors.ink');
+}
+
+/* Slim, elegant scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: theme('colors.gold.500' / 40%);
+  border-radius: 999px;
+}
+
+/* Focus visibility (accessibility) */
+:focus-visible {
+  outline: 2px solid theme('colors.gold.500');
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-white/70 dark:bg-ink/60 backdrop-blur-xl border border-white/40 dark:border-white/10 shadow-glass;
+  }
+
+  .eyebrow {
+    @apply font-mono text-xs tracking-widest2 uppercase text-gold-600 dark:text-gold-400;
+  }
+
+  .section-title {
+    @apply font-display italic text-3xl sm:text-4xl md:text-5xl leading-tight text-ink dark:text-pearl;
+  }
+
+  html[dir='rtl'] .section-title {
+    @apply font-arDisplay not-italic;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-navy-700 dark:bg-gold-500 px-6 sm:px-7 py-3 sm:py-3.5 text-sm font-semibold tracking-wide text-pearl dark:text-ink transition-all duration-300 hover:shadow-goldGlow hover:-translate-y-0.5;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink/15 dark:border-pearl/20 px-6 sm:px-7 py-3 sm:py-3.5 text-sm font-semibold tracking-wide text-ink dark:text-pearl transition-all duration-300 hover:border-gold-500 hover:text-gold-600 dark:hover:text-gold-400;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-ink/10 dark:border-pearl/15 px-3 py-1 text-xs font-medium text-ink/70 dark:text-pearl/70;
+  }
+
+  /* Keeps fixed corner elements (WhatsApp, back-to-top) clear of iOS home
+     indicator / Android gesture bar on devices with safe-area insets. */
+  .safe-bottom {
+    bottom: max(2rem, calc(1.5rem + env(safe-area-inset-bottom)));
+  }
+
+  /* Horizontally scrollable pill row on mobile, wraps normally from sm up. */
+  .chip-scroller {
+    @apply flex gap-2 overflow-x-auto pb-1 -mx-5 px-5 sm:mx-0 sm:px-0 sm:flex-wrap sm:overflow-visible;
+    scrollbar-width: none;
+  }
+  .chip-scroller::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

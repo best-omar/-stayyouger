@@ -1,0 +1,157 @@
+{
+  "brand": {
+    "name": "MyWorld Products",
+    "by": "by OmarSoft · Jlidi Network Solutions",
+    "tagline": "Best Future With BestOmar"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "categories": "Categories",
+    "about": "About",
+    "contact": "Contact",
+    "wellnessStore": "Wellness Store",
+    "training": "Training Courses"
+  },
+  "hero": {
+    "eyebrow": "OmarSoft · Jlidi Network Solutions · Tunisia",
+    "title": "A world of premium wellness, curated for you",
+    "subtitle": "Discover the full MyWorld Products catalogue — skincare, hair care, wellness and fragrance, presented with the care of a couture house.",
+    "cta_primary": "Explore the catalogue",
+    "cta_secondary": "Our story",
+    "scroll": "Scroll to discover"
+  },
+  "intro": {
+    "eyebrow": "The house",
+    "title": "OmarSoft, built on trust and know-how",
+    "body": "Founded by Omar Jlidi (BestOmar), OmarSoft · Jlidi Network Solutions brings together IT expertise, digital marketing and a curated selection of premium wellness products under one roof, from Djerba, Tunisia to the world.",
+    "stat_products": "Products",
+    "stat_categories": "Categories",
+    "stat_languages": "Languages"
+  },
+  "categories": {
+    "title": "Shop by category",
+    "subtitle": "Four worlds, one standard of excellence",
+    "skincare": "Skincare",
+    "skincare_desc": "Gold-infused serums and treatments for a radiant complexion",
+    "haircare": "Hair Care",
+    "haircare_desc": "Scalp and hair rituals for strength and shine",
+    "wellness": "Nutrition & Wellness",
+    "wellness_desc": "Collagen, immunity and performance formulas",
+    "fragrance": "Fragrance",
+    "fragrance_desc": "Signature body mists for every mood",
+    "viewAll": "View all",
+    "count_one": "{{count}} product",
+    "count_other": "{{count}} products"
+  },
+  "popular": {
+    "title": "Signature favorites",
+    "subtitle": "The products our community keeps coming back for"
+  },
+  "cta": {
+    "title": "Ready to build your MyWorld routine?",
+    "body": "Browse the full catalogue, or reach out directly on WhatsApp for personal guidance from BestOmar.",
+    "browse": "Browse products",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "products": {
+    "title": "All Products",
+    "subtitle": "39 formulations across 4 categories — filtered for you, in seconds",
+    "search_placeholder": "Search a product, ingredient, or line…",
+    "all_categories": "All categories",
+    "no_results_title": "No products match your search",
+    "no_results_body": "Try another keyword or clear your filters.",
+    "clear_filters": "Clear filters",
+    "results_one": "{{count}} result",
+    "results_other": "{{count}} results",
+    "kit_badge": "Discovery kit",
+    "popular_badge": "Best seller",
+    "view_details": "View details",
+    "order_now": "Order now",
+    "prev": "Previous",
+    "next": "Next",
+    "page": "Page {{current}} of {{total}}"
+  },
+  "product_detail": {
+    "back": "Back to products",
+    "sku": "Reference",
+    "line": "Line",
+    "category": "Category",
+    "availability": "Available in",
+    "description_title": "About this product",
+    "whatsapp_button": "Ask on WhatsApp",
+    "gallery_hint": "Tap image to enlarge",
+    "form_title": "Interested in this product?",
+    "form_subtitle": "Send us your details and we'll get back to you shortly.",
+    "related_title": "You may also like",
+    "regions": {
+      "international": "International",
+      "iraq": "Iraq",
+      "egypt": "Egypt"
+    }
+  },
+  "categories_page": {
+    "title": "Categories",
+    "subtitle": "Explore MyWorld Products, organized by ritual"
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title": "IT expertise meets premium wellness",
+    "p1": "OmarSoft · Jlidi Network Solutions was founded by Omar Jlidi, known across Tunisia and beyond as BestOmar, to bring together three disciplines: network & IT services, digital marketing, and the curated distribution of premium wellness and beauty products.",
+    "p2": "MyWorld Products is the wellness division of OmarSoft — a hand-picked catalogue of skincare, hair care, nutrition and fragrance formulas distributed through the MyLifestyle Network, presented here with the digital craftsmanship OmarSoft applies to every project it touches.",
+    "mission_title": "Mission",
+    "mission_body": "Make premium wellness and technology equally accessible, with honest guidance and genuine after-sales care.",
+    "vision_title": "Vision",
+    "vision_body": "Become the most trusted name in Tunisia — and across North Africa — for digital services and curated lifestyle products.",
+    "values_title": "Values",
+    "values_body": "Transparency, craftsmanship, and building long-term relationships over one-time sales.",
+    "cta": "Get in touch"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk",
+    "subtitle": "Questions about a product, a bulk order, or a partnership? We'd love to hear from you.",
+    "form": {
+      "name": "Full name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "message": "Message",
+      "message_placeholder": "Tell us what you're looking for…",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "success": "Thank you — your message has been prepared. Please confirm sending from your email app.",
+      "required": "This field is required"
+    },
+    "info_title": "Contact information",
+    "address": "Djerba Midoun, Tunisia",
+    "hours": "Mon–Sat · 9:00–18:00",
+    "social_title": "Follow us"
+  },
+  "footer": {
+    "tagline": "Best Future With BestOmar",
+    "quick_links": "Quick links",
+    "our_network": "Our network",
+    "legal": "Legal",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "rights": "All rights reserved.",
+    "wellness_store": "Health & Wellness Store",
+    "training_courses": "Training & Courses",
+    "made_with": "A digital experience by OmarSoft"
+  },
+  "common": {
+    "darkMode": "Toggle dark mode",
+    "language": "Language",
+    "backToTop": "Back to top",
+    "whatsapp": "Chat with us on WhatsApp",
+    "loading": "Loading…"
+  },
+  "seo": {
+    "home_title": "MyWorld Products | OmarSoft · Jlidi Network Solutions",
+    "home_desc": "Discover MyWorld Products — a premium catalogue of skincare, hair care, wellness and fragrance, curated by OmarSoft · Jlidi Network Solutions.",
+    "products_title": "All Products | MyWorld Products",
+    "about_title": "About Us | MyWorld Products",
+    "contact_title": "Contact | MyWorld Products",
+    "categories_title": "Categories | MyWorld Products"
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "categories": [
+    {
+      "id": "skincare",
+      "key": "categories.skincare",
+      "icon": "sparkles",
+      "color": "gold"
+    },
+    {
+      "id": "haircare",
+      "key": "categories.haircare",
+      "icon": "wind",
+      "color": "teal"
+    },
+    {
+      "id": "wellness",
+      "key": "categories.wellness",
+      "icon": "leaf",
+      "color": "navy"
+    },
+    {
+      "id": "fragrance",
+      "key": "categories.fragrance",
+      "icon": "flower",
+      "color": "gold"
+    }
+  ],
+  "products": [
+    {
+      "id": "oro-stem-serum",
+      "sku": "ORO-SRM-01",
+      "line": "ORO STEM",
+      "category": "skincare",
+      "popular": true,
+      "regions": ["international", "iraq"],
+      "name": { "fr": "ORO STEM Sérum", "en": "ORO STEM Serum", "ar": "سيروم أورو ستيم" },
+      "tagline": {
+        "fr": "Sérum à l'or 24 carats, technologie polypeptidique avancée",
+        "en": "24K gold serum powered by advanced polypeptide technology",
+        "ar": "سيروم بالذهب عيار 24 قيراطاً بتقنية الببتيدات المتطورة"
+      },
+      "description": {
+        "fr": "Enrichi en paillettes d'or cosmétique 24 carats et propulsé par une technologie polypeptidique avancée, ce sérum haute performance offre une concentration riche en acide hyaluronique. Il illumine, affine et nourrit la peau en profondeur pour un teint visiblement régénéré.",
+        "en": "Enriched with 24K cosmetic gold flakes and powered by advanced polypeptide technology, this high-performance serum boasts a rich concentration of hyaluronic acid. It illuminates, refines and deeply nourishes the skin, delivering a visibly regenerated complexion.",
+        "ar": "هذا السيروم عالي الأداء، المدعم بتقنية الببتيدات المتطورة والمخصب برقائق الذهب التجميلي عيار 24 قيراطاً، غني بتركيز عالٍ من حمض الهيالورونيك. يمنح البشرة إشراقاً ونعومة وتغذية عميقة لمظهر متجدد بوضوح."
+      }
+    },
+    {
+      "id": "oro-stem-cleanser",
+      "sku": "ORO-CLN-02",
+      "line": "ORO STEM",
+      "category": "skincare",
+      "popular": false,
+      "regions": ["international", "iraq"],
+      "name": { "fr": "ORO STEM Nettoyant Visage Quotidien", "en": "ORO STEM Daily Facial Cleanser", "ar": "غسول أورو ستيم اليومي للوجه" },
+      "tagline": {
+        "fr": "Aloe vera, lavande et pamplemousse purifiant",
+        "en": "Aloe vera, lavender and purifying grapefruit",
+        "ar": "الألوفيرا واللافندر والجريب فروت المنقّي"
+      },
+      "description": {
+        "fr": "Élaboré à partir d'un mélange harmonieux d'aloe vera apaisant, de lavande revigorante et de pamplemousse purifiant, ce nettoyant purifie sans effort la peau, la laissant fraîche, revitalisée et prête à rayonner.",
+        "en": "Crafted with a harmonious blend of soothing aloe vera, invigorating lavender and purifying grapefruit, this cleanser effortlessly purifies your skin, leaving it feeling refreshed, revitalized and ready to glow.",
+        "ar": "صُمم هذا الغسول من مزيج متناغم من الألوفيرا المهدئة واللافندر المنعش والجريب فروت المنقّي، فينظف البشرة بلطف تارًكاً إياها منتعشة ومتجددة وجاهزة للإشراق."
+      }
+    },
+    {
+      "id": "oro-stem-gel",
+      "sku": "ORO-GEL-03",
+      "line": "ORO STEM",
+      "category": "skincare",
+      "popular": false,
+      "regions": ["international", "iraq"],
+      "name": { "fr": "ORO STEM Gel Traitant Régénérant", "en": "ORO STEM Skin Rejuvenating Treatment Gel", "ar": "جل أورو ستيم لتجديد البشرة" },
+      "tagline": {
+        "fr": "Argent colloïdal nano, aloe et eau de fleur de lavande",
+        "en": "Nano colloidal silver, aloe and lavender flower water",
+        "ar": "الفضة الغروانية النانوية وماء زهرة اللافندر"
+      },
+      "description": {
+        "fr": "Ce gel de soin, infusé d'argent colloïdal nano, de jus de feuille d'aloe, de charbon actif et d'eau apaisante de fleur de lavande, offre un mélange harmonieux d'hydratation et d'équilibre cutané.",
+        "en": "This treatment gel, infused with nano colloidal silver, aloe leaf juice, activated charcoal and soothing lavender flower water, offers a harmonious blend of hydration and skin-balancing benefits.",
+        "ar": "هذا الجل العلاجي، المخصّب بالفضة الغروانية النانوية وعصير أوراق الألوفيرا والفحم المنشط وماء زهرة اللافندر المهدئ، يقدم مزيجاً متوازناً من الترطيب وتوازن البشرة."
+      }
+    },
+    {
+      "id": "oro-stem-serum-sample",
+      "sku": "ORO-SRM-K7",
+      "line": "ORO STEM",
+      "category": "skincare",
+      "popular": false,
+      "kit": true,
+      "regions": ["international"],
+      "name": { "fr": "ORO STEM Sérum — Kit Découverte 7 Jours", "en": "ORO STEM Serum Samples (7-Day Kit)", "ar": "سيروم أورو ستيم — عينة تجريبية 7 أيام" },
+      "tagline": {
+        "fr": "Le format idéal pour découvrir le sérum à l'or",
+        "en": "The perfect format to discover our signature gold serum",
+        "ar": "الحجم المثالي لتجربة سيروم الذهب"
+      },
+      "description": {
+        "fr": "Un format découverte de 7 jours du sérum ORO STEM, enrichi en or cosmétique 24 carats, pour tester ses bienfaits régénérants avant d'adopter le format complet.",
+        "en": "A 7-day discovery format of the ORO STEM Serum, enriched with 24K cosmetic gold, to experience its regenerating benefits before committing to the full size.",
+        "ar": "عينة تجريبية لمدة 7 أيام من سيروم أورو ستيم المخصب بالذهب التجميلي عيار 24 قيراطاً، لتجربة فوائده المجددة قبل اقتناء الحجم الكامل."
+      }
+    },
+    {
+      "id": "oro-stem-gel-sample",
+      "sku": "ORO-GEL-K7",
+      "line": "ORO STEM",
+      "category": "skincare",
+      "popular": false,
+      "kit": true,
+      "regions": ["international"],
+      "name": { "fr": "ORO STEM Gel Régénérant — Kit 7 Jours", "en": "ORO STEM Skin Rejuvenating Gel Samples (7-Day Kit)", "ar": "جل أورو ستيم — عينة تجريبية 7 أيام" },
+      "tagline": {
+        "fr": "Format découverte du gel régénérant",
+        "en": "Discovery format of the rejuvenating gel",
+        "ar": "الحجم التجريبي للجل المجدد"
+      },
+      "description": {
+        "fr": "Ce format d'essai de 7 jours reprend la même formule au collagène nano et au charbon actif que le gel régénérant ORO STEM, pour une découverte en toute simplicité.",
+        "en": "This 7-day trial size carries the same nano colloidal silver and activated charcoal formula as the full ORO STEM rejuvenating gel, for an easy first discovery.",
+        "ar": "يحتوي هذا الحجم التجريبي لمدة 7 أيام على نفس تركيبة الفضة الغروانية النانوية والفحم المنشط الموجودة في جل أورو ستيم الكامل، لتجربة أولى سهلة."
+      }
+    },
+    {
+      "id": "oro-stem-cleanser-sample",
+      "sku": "ORO-CLN-K7",
+      "line": "ORO STEM",
+      "category": "skincare",
+      "popular": false,
+      "kit": true,
+      "regions": ["international"],
+      "name": { "fr": "ORO STEM Nettoyant — Kit 7 Jours", "en": "ORO STEM Daily Facial Cleanser Samples (7-Day Kit)", "ar": "غسول أورو ستيم — عينة تجريبية 7 أيام" },
+      "tagline": {
+        "fr": "Format découverte du nettoyant quotidien",
+        "en": "Discovery format of the daily cleanser",
+        "ar": "الحجم التجريبي للغسول اليومي"
+      },
+      "description": {
+        "fr": "Le format idéal de 7 jours pour découvrir le nettoyant quotidien ORO STEM et sa formule apaisante à l'aloe vera, à la lavande et au pamplemousse.",
+        "en": "The ideal 7-day format to discover the ORO STEM daily cleanser and its soothing aloe vera, lavender and grapefruit formula.",
+        "ar": "الحجم المثالي لمدة 7 أيام لتجربة غسول أورو ستيم اليومي وتركيبته المهدئة بالألوفيرا واللافندر والجريب فروت."
+      }
+    },
+    {
+      "id": "vie-serum",
+      "sku": "VIE-SRM-01",
+      "line": "VIE",
+      "category": "skincare",
+      "popular": false,
+      "regions": ["international"],
+      "name": { "fr": "VIE Sérum", "en": "VIE Serum", "ar": "سيروم في" },
+      "tagline": {
+        "fr": "Une solution de soin puissante à la touche parfumée",
+        "en": "A powerhouse skincare solution with a delightful touch of perfume",
+        "ar": "حل عناية فائق بلمسة عطرية رائعة"
+      },
+      "description": {
+        "fr": "VIE Sérum est une solution de soin puissante, formulée avec un mélange d'ingrédients clés conçus pour régénérer et sublimer le teint. Avec sa touche parfumée délicate, il ne se contente pas de revitaliser la peau, il éveille aussi les sens.",
+        "en": "VIE Serum is a powerhouse skincare solution formulated with a blend of key ingredients designed to rejuvenate and enhance complexion. With a delightful touch of perfume, VIE Serum not only revitalizes but also indulges the senses.",
+        "ar": "سيروم في هو حل عناية فائق، مصمم بمزيج من المكونات الأساسية لتجديد البشرة وتحسين مظهرها. وبفضل لمسته العطرية الرائعة، لا يكتفي بإنعاش البشرة بل يدلل الحواس أيضاً."
+      }
+    },
+    {
+      "id": "vie-gel",
+      "sku": "VIE-GEL-02",
+      "line": "VIE",
+      "category": "skincare",
+      "popular": false,
+      "regions": ["international"],
+      "name": { "fr": "VIE Gel", "en": "VIE Gel", "ar": "جل في" },
+      "tagline": {
+        "fr": "Vitamines A, E, F et acide hyaluronique",
+        "en": "Vitamins A, E, F and Hyaluronic Acid",
+        "ar": "فيتامينات A و E و F وحمض الهيالورونيك"
+      },
+      "description": {
+        "fr": "VIE Gel est une solution de soin de dernière génération, formulée avec un mélange sophistiqué d'ingrédients clés dont les vitamines A, E, F et l'acide hyaluronique, élaborée grâce à une technologie polyvalente avancée.",
+        "en": "VIE Gel is a cutting-edge skincare solution formulated with a sophisticated blend of key ingredients, including Vitamins A, E, F and Hyaluronic Acid, crafted through advanced polyvalent technology.",
+        "ar": "جل في هو حل عناية بالبشرة متطور، مصاغ بمزيج متقن من المكونات الأساسية بما فيها فيتامينات A و E و F وحمض الهيالورونيك، بفضل تقنية متعددة التكافؤ متقدمة."
+      }
+    },
+    {
+      "id": "vie-cleanser",
+      "sku": "VIE-CLN-03",
+      "line": "VIE",
+      "category": "skincare",
+      "popular": false,
+      "regions": ["international"],
+      "name": { "fr": "VIE Nettoyant", "en": "VIE Cleanser", "ar": "غسول في" },
+      "tagline": {
+        "fr": "Une routine de nettoyage transformée en rituel",
+        "en": "A daily cleansing routine transformed into a ritual",
+        "ar": "روتين تنظيف يتحول إلى طقس يومي"
+      },
+      "description": {
+        "fr": "VIE Nettoyant, un essentiel de soin méticuleusement conçu, transforme votre routine de nettoyage quotidienne en une expérience luxueuse et revitalisante qui dépasse les bases.",
+        "en": "VIE Cleanser, a meticulously crafted skincare essential, is designed to transform your daily cleansing routine into a luxurious and rejuvenating experience that goes beyond the basics.",
+        "ar": "غسول في، أساسية عناية مصممة بعناية فائقة، تحوّل روتين التنظيف اليومي إلى تجربة فاخرة ومنعشة تتجاوز الأساسيات."
+      }
+    },
+    {
+      "id": "vie-sunscreen",
+      "sku": "VIE-SUN-04",
+      "line": "VIE",
+      "category": "skincare",
+      "popular": false,
+      "regions": ["international"],
+      "name": { "fr": "VIE Écran Solaire SPF 50", "en": "VIE Sunscreen SPF 50", "ar": "واقي شمس في SPF 50" },
+      "tagline": {
+        "fr": "Protection physique et chimique par nanotechnologie",
+        "en": "Physical & chemical protection powered by nanotechnology",
+        "ar": "حماية فيزيائية وكيميائية بتقنية النانو"
+      },
+      "description": {
+        "fr": "Préparé par nanotechnologie, VIE Écran Solaire offre une protection physique et chimique contre les UVA et UVB, avec un fini transparent, sans trace blanche, tout en corrigeant rougeurs, déshydratation et teint terne.",
+        "en": "VIE Sunscreen is prepared by nanotechnology, offering physical and chemical protection against UVA and UVB, with a transparent finish, no white cast, while correcting redness, dehydration and dullness.",
+        "ar": "واقي الشمس في، المحضّر بتقنية النانو، يوفر حماية فيزيائية وكيميائية من أشعة UVA وUVB، بملمس شفاف وبدون أثر أبيض، مع تصحيح الاحمرار والجفاف وباهتان البشرة."
+      }
+    },
+    {
+      "id": "vie-gro-hair-serum",
+      "sku": "GRO-SRM-01",
+      "line": "GRO",
+      "category": "haircare",
+      "popular": false,
+      "regions": ["international"],
+      "name": { "fr": "VIE GRO Sérum Capillaire", "en": "VIE GRO Hair Serum", "ar": "سيروم الشعر GRO" },
+      "tagline": {
+        "fr": "Solution naturelle pour cheveux plus forts et en meilleure santé",
+        "en": "A natural solution for healthier, stronger hair",
+        "ar": "حل طبيعي لشعر أقوى وأكثر صحة"
+      },
+      "description": {
+        "fr": "Le sérum VIE Style GRO est une solution naturelle puissante pour des cheveux plus sains et plus forts. Son mélange unique d'ingrédients actifs nourrit le cuir chevelu, stimule la pousse et renforce la vitalité capillaire.",
+        "en": "Vie Style GRO Hair Serum is a powerful, natural solution for healthier, stronger hair. Its unique blend of active ingredients nourishes the scalp, promotes growth and enhances hair vitality.",
+        "ar": "سيروم في ستايل GRO هو حل طبيعي فعال لشعر أقوى وأكثر صحة. مزيجه الفريد من المكونات الفعالة يغذي فروة الرأس ويحفز النمو ويعزز حيوية الشعر."
+      }
+    },
+    {
+      "id": "gro-shampoo",
+      "sku": "GRO-SHP-02",
+      "line": "GRO",
+      "category": "haircare",
+      "popular": false,
+      "regions": ["international"],
+      "name": { "fr": "GRO Shampooing Anti-Chute", "en": "GRO Shampoo — Anti Hair Loss", "ar": "شامبو GRO المضاد لتساقط الشعر" },
+      "tagline": {
+        "fr": "Une formule dédiée à la lutte contre la chute des cheveux",
+        "en": "A formula dedicated to fighting hair loss",
+        "ar": "تركيبة مخصصة لمكافحة تساقط الشعر"
+      },
+      "description": {
+        "fr": "GRO Shampooing est formulé pour lutter contre la chute des cheveux tout en nettoyant en douceur le cuir chevelu, préparant ainsi le terrain pour une chevelure plus dense et vigoureuse.",
+        "en": "GRO Shampoo is formulated to fight hair loss while gently cleansing the scalp, preparing the way for fuller, more vigorous-looking hair.",
+        "ar": "شامبو GRO مصمم لمكافحة تساقط الشعر مع تنظيف فروة الرأس بلطف، مما يمهد الطريق لشعر أكثف وأكثر حيوية."
+      }
+    },
+    {
+      "id": "gro-conditioner",
+      "sku": "GRO-CND-03",
+      "line": "GRO",
+      "category": "haircare",
+      "popular": false,
+      "regions": ["international"],
+      "name": { "fr": "GRO Après-Shampooing", "en": "GRO Conditioner", "ar": "بلسم GRO" },
+      "tagline": {
+        "fr": "Douceur et brillance restaurées",
+        "en": "Restores hair softness and shine",
+        "ar": "يستعيد نعومة الشعر ولمعانه"
+      },
+      "description": {
+        "fr": "GRO Après-Shampooing restaure la douceur et la brillance des cheveux, en complément idéal du shampooing anti-chute GRO pour une routine capillaire complète.",
+        "en": "GRO Conditioner restores hair softness and shine, the ideal companion to the GRO anti hair loss shampoo for a complete hair care routine.",
+        "ar": "بلسم GRO يعيد للشعر نعومته ولمعانه، وهو الرفيق المثالي لشامبو GRO المضاد للتساقط لروتين عناية كامل بالشعر."
+      }
+    },
+    {
+      "id": "gro-serum",
+      "sku": "GRO-SRM-90",
+      "line": "GRO",
+      "category": "haircare",
+      "popular": false,
+      "regions": ["international"],
+      "name": { "fr": "GRO Sérum 90 ML", "en": "GRO Serum 90ML", "ar": "سيروم GRO 90 مل" },
+      "tagline": {
+        "fr": "Favorise la pousse des cheveux",
+        "en": "Promotes hair growth",
+        "ar": "يحفز نمو الشعر"
+      },
+      "description": {
+        "fr": "Le sérum GRO 90 ML est conçu pour favoriser la pousse des cheveux, en complément des soins GRO Shampooing et Après-Shampooing.",
+        "en": "GRO Serum 90ML is designed to promote hair growth, complementing the GRO Shampoo and Conditioner routine.",
+        "ar": "سيروم GRO بحجم 90 مل مصمم لتحفيز نمو الشعر، ليكمل روتين شامبو وبلسم GRO."
+      }
+    },
+    {
+      "id": "ski-collagen",
+      "sku": "SKI-COL-01",
+      "line": "SKI",
+      "category": "wellness",
+      "popular": true,
+      "regions": ["international", "iraq", "egypt"],
+      "name": { "fr": "SKI Collagen — Boisson Beauté", "en": "SKI Collagen Beauty Drink", "ar": "سكاي كولاجين — مشروب الجمال" },
+      "tagline": {
+        "fr": "Collagène hydrolysé, acides aminés et vitamines",
+        "en": "Hydrolyzed collagen peptides, amino acids and vitamins",
+        "ar": "كولاجين محلل وأحماض أمينية وفيتامينات"
+      },
+      "description": {
+        "fr": "SKI Collagen est un mélange de boisson délicieux et nutritif, riche en acides aminés, en peptides de collagène bovin hydrolysé, en vitamines et en minéraux. Ce mélange unique de vitamines et de peptides de collagène soutient naturellement tous les types de peau.",
+        "en": "SKI Collagen is a delicious and nutritious drink mix packed with amino acids, hydrolyzed bovine collagen peptides, vitamins and minerals. This unique blend of vitamins and collagen peptides helps support naturally all skin types.",
+        "ar": "سكاي كولاجين هو مزيج مشروب لذيذ ومغذٍّ، غني بالأحماض الأمينية وببتيدات الكولاجين البقري المحللة والفيتامينات والمعادن. هذا المزيج الفريد من الفيتامينات وببتيدات الكولاجين يدعم جميع أنواع البشرة بشكل طبيعي."
+      }
+    },
+    {
+      "id": "lft-energy",
+      "sku": "LFT-ENR-01",
+      "line": "LFT",
+      "category": "wellness",
+      "popular": true,
+      "regions": ["international", "iraq"],
+      "name": { "fr": "LFT Boisson Énergisante Pre-Workout", "en": "LFT Energy and Pre-Workout Drink", "ar": "LFT — مشروب الطاقة لما قبل التمرين" },
+      "tagline": {
+        "fr": "Énergie immédiate, performance sportive durable",
+        "en": "Immediate energy, sustained athletic performance",
+        "ar": "طاقة فورية وأداء رياضي مستدام"
+      },
+      "description": {
+        "fr": "LFT offre des résultats optimaux pour se sentir énergique tout au long de la journée et pour améliorer la performance sportive.",
+        "en": "LFT delivers optimum results for feeling energetic throughout the day and for better athletic performance.",
+        "ar": "يقدم LFT نتائج مثالية للشعور بالنشاط طوال اليوم ولتحسين الأداء الرياضي."
+      }
+    },
+    {
+      "id": "cfc-coffee-collagen",
+      "sku": "CFC-COF-01",
+      "line": "CFC",
+      "category": "wellness",
+      "popular": false,
+      "regions": ["international"],
+      "name": { "fr": "CFC Coffee Collagen", "en": "CFC Coffee Collagen", "ar": "سي إف سي — قهوة الكولاجين" },
+      "tagline": {
+        "fr": "Café instantané au collagène, faible en calories",
+        "en": "Instant collagen coffee latte, low in calories",
+        "ar": "قهوة لاتيه فورية بالكولاجين، منخفضة السعرات"
+      },
+      "description": {
+        "fr": "Cette boisson instantanée de type café latte est spécialement conçue pour favoriser la santé de la peau, des cheveux et des ongles, soutenir la fonction articulaire et accompagner la gestion du poids grâce à sa faible teneur en calories, tout en offrant un regain de caféine revigorant.",
+        "en": "This instant coffee latte drink is specially crafted to promote skin, hair and nail health, support joint function and even assist in weight management thanks to its low-calorie content, with a caffeine boost that revs you up.",
+        "ar": "هذا المشروب الفوري بنكهة قهوة اللاتيه مصمم خصيصاً لتعزيز صحة البشرة والشعر والأظافر، ودعم وظيفة المفاصل، بل والمساعدة في إدارة الوزن بفضل محتواه المنخفض من السعرات، مع جرعة كافيين منعشة."
+      }
+    },
+    {
+      "id": "ncs",
+      "sku": "NCS-IMM-01",
+      "line": "NCS",
+      "category": "wellness",
+      "popular": false,
+      "regions": ["international", "iraq"],
+      "name": { "fr": "NCS — Gouttes Immunité", "en": "NCS", "ar": "NCS — قطرات المناعة" },
+      "tagline": {
+        "fr": "Argent colloïdal nano et plantes fortifiantes",
+        "en": "Nano colloidal silver with powerful herbs",
+        "ar": "فضة غروانية نانوية بأعشاب مقوية"
+      },
+      "description": {
+        "fr": "NCS combine la meilleure nutrition naturelle issue de l'argent colloïdal nano avec un mélange de plantes puissantes, dont le thé de ginseng, l'échinacée et le thé de baie de sureau, pour soutenir la santé immunitaire globale.",
+        "en": "NCS combines the finest natural nutrition from nano colloidal silver with a blend of powerful herbs, including Ginseng Tea, Echinacea and Elderberry Tea, to support overall immune health.",
+        "ar": "يجمع NCS بين أرقى تغذية طبيعية من الفضة الغروانية النانوية ومزيج من الأعشاب الفعالة، بما فيها شاي الجينسنغ والإشنسا وشاي التوت الأسود، لدعم صحة المناعة العامة."
+      }
+    },
+    {
+      "id": "slm",
+      "sku": "SLM-WGT-01",
+      "line": "SLM",
+      "category": "wellness",
+      "popular": true,
+      "regions": ["international", "iraq", "egypt"],
+      "name": { "fr": "SLM — Complément Minceur", "en": "SLM Weight Management Supplement", "ar": "SLM — مكمل إدارة الوزن" },
+      "tagline": {
+        "fr": "Extraits végétaux pour un métabolisme équilibré",
+        "en": "Plant extracts for a balanced metabolism",
+        "ar": "مستخلصات نباتية لأيض متوازن"
+      },
+      "description": {
+        "fr": "SLM est conçu pour soutenir naturellement votre parcours de gestion du poids. Avec un mélange d'extraits végétaux puissants, de vitamines et de nutriments, il aide à améliorer le métabolisme, réduire la graisse abdominale et favoriser la croissance musculaire.",
+        "en": "SLM is designed to support your weight management journey naturally. With a blend of powerful plant extracts, vitamins and nutrients, it helps enhance metabolism, reduce belly fat and promote muscle growth.",
+        "ar": "صُمم SLM لدعم رحلة إدارة الوزن بشكل طبيعي. بفضل مزيج من المستخلصات النباتية الفعالة والفيتامينات والمغذيات، يساعد على تحسين الأيض وتقليل دهون البطن وتعزيز نمو العضلات."
+      }
+    },
+    {
+      "id": "sol-midnight-charm",
+      "sku": "SOL-MDC-01",
+      "line": "SOL",
+      "category": "fragrance",
+      "popular": false,
+      "regions": ["international"],
+      "name": { "fr": "SOL Brume Corporelle — Midnight Charm", "en": "SOL Body Splash — Midnight Charm", "ar": "SOL — عطر الجسم Midnight Charm" },
+      "tagline": {
+        "fr": "Une brume envoûtante pour les soirées", "en": "A captivating mist for the evening", "ar": "رذاذ عطري ساحر للسهرات"
+      },
+      "description": {
+        "fr": "SOL Midnight Charm est une brume corporelle raffinée, pensée pour envelopper la peau d'un sillage sensuel et mémorable.",
+        "en": "SOL Midnight Charm is a refined body splash, crafted to wrap the skin in a sensual and memorable trail.",
+        "ar": "SOL Midnight Charm عطر جسم راقٍ، صُمم ليمنح البشرة أثراً حسّياً لا يُنسى."
+      }
+    },
+    {
+      "id": "sol-secret-passion",
+      "sku": "SOL-SPS-02",
+      "line": "SOL",
+      "category": "fragrance",
+      "popular": false,
+      "regions": ["international"],
+      "name": { "fr": "SOL Brume Corporelle — Secret Passion", "en": "SOL Body Splash — Secret Passion", "ar": "SOL — عطر الجسم Secret Passion" },
+      "tagline": {
+        "fr": "Une note florale intense et passionnée", "en": "An intense, passionate floral note", "ar": "نفحة زهرية جريئة ومثيرة"
+      },
+      "description": {
+        "fr": "SOL Secret Passion associe des notes florales intenses à une fraîcheur légère, pour une brume corporelle au caractère affirmé.",
+        "en": "SOL Secret Passion pairs intense floral notes with a light freshness, for a body splash with real character.",
+        "ar": "يجمع SOL Secret Passion بين نفحات زهرية جريئة وانتعاش خفيف، ليقدم عطر جسم بشخصية مميزة."
+      }
+    },
+    {
+      "id": "sol-velvet-kiss",
+      "sku": "SOL-VLK-03",
+      "line": "SOL",
+      "category": "fragrance",
+      "popular": false,
+      "regions": ["international"],
+      "name": { "fr": "SOL Brume Corporelle — Velvet Kiss", "en": "SOL Body Splash — Velvet Kiss", "ar": "SOL — عطر الجسم Velvet Kiss" },
+      "tagline": {
+        "fr": "Douceur veloutée et sillage délicat", "en": "Velvety softness and a delicate trail", "ar": "نعومة مخملية وأثر عطري رقيق"
+      },
+      "description": {
+        "fr": "SOL Velvet Kiss enveloppe la peau d'une touche douce et veloutée, pour un parfum de tous les jours à la fois délicat et durable.",
+        "en": "SOL Velvet Kiss wraps the skin in a soft, velvety touch, for an everyday fragrance that is both delicate and long-lasting.",
+        "ar": "يمنح SOL Velvet Kiss البشرة لمسة ناعمة ومخملية، ليكون عطراً يومياً رقيقاً وثابتاً في آن واحد."
+      }
+    },
+    {
+      "id": "sol-petal-dream",
+      "sku": "SOL-PTD-04",
+      "line": "SOL",
+      "category": "fragrance",
+      "popular": false,
+      "regions": ["international"],
+      "name": { "fr": "SOL Brume Corporelle — Petal Dream", "en": "SOL Body Splash — Petal Dream", "ar": "SOL — عطر الجسم Petal Dream" },
+      "tagline": {
+        "fr": "Un bouquet floral lumineux et onirique", "en": "A luminous, dreamlike floral bouquet", "ar": "باقة زهرية مشرقة وحالمة"
+      },
+      "description": {
+        "fr": "SOL Petal Dream offre un bouquet floral lumineux, aussi délicat qu'un rêve, pour une brume corporelle féminine et raffinée.",
+        "en": "SOL Petal Dream offers a luminous floral bouquet, as delicate as a dream, for a feminine and refined body splash.",
+        "ar": "يقدم SOL Petal Dream باقة زهرية مشرقة رقيقة كالحلم، لعطر جسم أنثوي وراقٍ."
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://solutionsnetjlidi-dotcom.github.io/myworld-showcase/sitemap.xml
